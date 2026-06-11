@@ -1,0 +1,98 @@
+[
+  {
+    "alert_id": "A15434002",
+    "timestamp": "2026-03-12T15:43:40.090216",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 10,
+    "density_per_m2": 0.5555555555555556,
+    "safe_capacity": 9,
+    "over_capacity": 1,
+    "action": "Alert on-site security; monitor zone closely"
+  },
+  {
+    "alert_id": "A15441102",
+    "timestamp": "2026-03-12T15:44:11.028785",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 10,
+    "density_per_m2": 0.5555555555555556,
+    "safe_capacity": 9,
+    "over_capacity": 1,
+    "action": "Alert on-site security; monitor zone closely"
+  },
+  {
+    "alert_id": "A17390702",
+    "timestamp": "2026-03-12T17:39:07.746416",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 11,
+    "density_per_m2": 0.55,
+    "safe_capacity": 10,
+    "over_capacity": 1,
+    "action": "Alert on-site security; monitor zone closely"
+  },
+  {
+    "alert_id": "A17393902",
+    "timestamp": "2026-03-12T17:39:39.760854",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 12,
+    "density_per_m2": 0.6,
+    "safe_capacity": 10,
+    "over_capacity": 2,
+    "action": "Alert on-site security; monitor zone closely"
+  },
+  {
+    "alert_id": "A17415002",
+    "timestamp": "2026-03-12T17:41:50.991333",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 11,
+    "density_per_m2": 0.55,
+    "safe_capacity": 10,
+    "over_capacity": 1,
+    "action": "Alert on-site security; monitor zone closely"
+  },
+  {
+    "alert_id": "A17422102",
+    "timestamp": "2026-03-12T17:42:21.081653",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 12,
+    "density_per_m2": 0.6,
+    "safe_capacity": 10,
+    "over_capacity": 2,
+    "action": "Alert on-site security; monitor zone closely"
+  },
+  {
+    "alert_id": "A19281502",
+    "timestamp": "2026-03-12T19:28:15.559864",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 11,
+    "density_per_m2": 0.55,
+    "safe_capacity": 10,
+    "over_capacity": 1,
+    "action": "Alert on-site security; monitor zone closely"
+  },
+  {
+    "alert_id": "A19285802",
+    "timestamp": "2026-03-12T19:28:58.140417",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 11,
+    "density_per_m2": 0.55,
+    "safe_capacity": 10,
+    "over_capacity": 1,
+    "action": "Alert on-site security; monitor zone closely"
+  }
+]

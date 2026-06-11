@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2026-03-12T17:12:52.852414",
+    "hazard_type": "FIGHT / PANIC",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 6 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Take immediate action"
+  },
+  {
+    "timestamp": "2026-03-12T17:13:10.085453",
+    "hazard_type": "FIGHT / PANIC",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 4 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Take immediate action"
+  }
+]

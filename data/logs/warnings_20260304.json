@@ -1,0 +1,152 @@
+[
+  {
+    "timestamp": "2026-03-04T04:06:59.710315",
+    "hazard_type": "CROWD SURGE",
+    "severity": "CRITICAL",
+    "priority": 5,
+    "zone_name": "Zone 2",
+    "description": "Zone 2: Density surged +100% in 10 frames (0.11 \u2192 0.21 p/m\u00b2)",
+    "icon": "\ud83c\udd98",
+    "action": "Halt incoming crowd \u2014 access control to all gates"
+  },
+  {
+    "timestamp": "2026-03-04T04:18:33.331850",
+    "hazard_type": "CROWD SURGE",
+    "severity": "CRITICAL",
+    "priority": 5,
+    "zone_name": "Zone 1",
+    "description": "Zone 1: Density surged +100% in 10 frames (0.10 \u2192 0.20 p/m\u00b2)",
+    "icon": "\ud83c\udd98",
+    "action": "Halt incoming crowd \u2014 access control to all gates"
+  },
+  {
+    "timestamp": "2026-03-04T14:58:15.728892",
+    "hazard_type": "CROWD SURGE",
+    "severity": "CRITICAL",
+    "priority": 5,
+    "zone_name": "Zone 1",
+    "description": "Zone 1: Density surged +100% in 10 frames (0.17 \u2192 0.33 p/m\u00b2)",
+    "icon": "\ud83c\udd98",
+    "action": "Halt incoming crowd \u2014 access control to all gates"
+  },
+  {
+    "timestamp": "2026-03-04T04:01:11.997476",
+    "hazard_type": "FIGHT / ALTERCATION",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 6 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Deploy security \u2014 clear surrounding crowd immediately"
+  },
+  {
+    "timestamp": "2026-03-04T04:01:42.510178",
+    "hazard_type": "FIGHT / ALTERCATION",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 4 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Deploy security \u2014 clear surrounding crowd immediately"
+  },
+  {
+    "timestamp": "2026-03-04T04:06:59.710315",
+    "hazard_type": "FIGHT / ALTERCATION",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 6 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Deploy security \u2014 clear surrounding crowd immediately"
+  },
+  {
+    "timestamp": "2026-03-04T04:08:12.701335",
+    "hazard_type": "FIGHT / ALTERCATION",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 4 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Deploy security \u2014 clear surrounding crowd immediately"
+  },
+  {
+    "timestamp": "2026-03-04T04:18:11.896717",
+    "hazard_type": "FIGHT / PANIC",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 6 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Take immediate action"
+  },
+  {
+    "timestamp": "2026-03-04T04:18:44.181610",
+    "hazard_type": "FIGHT / PANIC",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 4 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Take immediate action"
+  },
+  {
+    "timestamp": "2026-03-04T04:29:11.370558",
+    "hazard_type": "FIGHT / PANIC",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 6 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Take immediate action"
+  },
+  {
+    "timestamp": "2026-03-04T04:29:29.489182",
+    "hazard_type": "FIGHT / PANIC",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 4 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Take immediate action"
+  },
+  {
+    "timestamp": "2026-03-04T12:48:29.194495",
+    "hazard_type": "FIGHT / PANIC",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 6 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Take immediate action"
+  },
+  {
+    "timestamp": "2026-03-04T12:48:48.959560",
+    "hazard_type": "FIGHT / PANIC",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 4 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Take immediate action"
+  },
+  {
+    "timestamp": "2026-03-04T14:16:49.340002",
+    "hazard_type": "FIGHT / PANIC",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 6 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Take immediate action"
+  },
+  {
+    "timestamp": "2026-03-04T14:17:24.849453",
+    "hazard_type": "FIGHT / PANIC",
+    "severity": "HIGH",
+    "priority": 4,
+    "zone_name": "Unspecified",
+    "description": "Altercation detected \u2014 4 people in close confrontation",
+    "icon": "\ud83d\udc4a",
+    "action": "Take immediate action"
+  }
+]

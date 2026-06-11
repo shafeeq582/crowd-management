@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-03-25T08:30:49.649470",
+  "total": 1,
+  "warnings": [
+    {
+      "source": "hazard",
+      "priority": 4,
+      "severity": "HIGH",
+      "hazard_type": "FIRE DETECTED",
+      "zone_name": "Zone 1",
+      "description": "Fire detected \u2014 1 source(s), confidence 59%",
+      "icon": "\ud83d\udd25",
+      "action": "Call fire services \u2014 initiate full evacuation",
+      "timestamp": "2026-03-25T08:30:49.649470"
+    }
+  ]
+}

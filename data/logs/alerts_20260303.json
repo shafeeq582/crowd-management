@@ -1,0 +1,167 @@
+[
+  {
+    "alert_id": "ALT20260303121101001",
+    "timestamp": "2026-03-03T12:11:01.530559",
+    "zone_id": 1,
+    "zone_name": "Zone 1",
+    "status": "WARNING",
+    "people_count": 5,
+    "density_per_m2": 1.0,
+    "safe_capacity": 2,
+    "occupancy_percent": 250
+  },
+  {
+    "alert_id": "ALT20260303121231001",
+    "timestamp": "2026-03-03T12:12:31.793530",
+    "zone_id": 1,
+    "zone_name": "Zone 1",
+    "status": "WARNING",
+    "people_count": 3,
+    "density_per_m2": 1.0,
+    "safe_capacity": 1,
+    "occupancy_percent": 300
+  },
+  {
+    "alert_id": "ALT20260303121231002",
+    "timestamp": "2026-03-03T12:12:31.918165",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 3,
+    "density_per_m2": 0.6,
+    "safe_capacity": 2,
+    "occupancy_percent": 150
+  },
+  {
+    "alert_id": "ALT20260303121236001",
+    "timestamp": "2026-03-03T12:12:36.724953",
+    "zone_id": 1,
+    "zone_name": "Zone 1",
+    "status": "DANGER",
+    "people_count": 7,
+    "density_per_m2": 2.3333333333333335,
+    "safe_capacity": 1,
+    "occupancy_percent": 700
+  },
+  {
+    "alert_id": "ALT20260303121253001",
+    "timestamp": "2026-03-03T12:12:53.159379",
+    "zone_id": 1,
+    "zone_name": "Zone 1",
+    "status": "DANGER",
+    "people_count": 7,
+    "density_per_m2": 2.3333333333333335,
+    "safe_capacity": 1,
+    "occupancy_percent": 700
+  },
+  {
+    "alert_id": "ALT20260303121302002",
+    "timestamp": "2026-03-03T12:13:02.037085",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 3,
+    "density_per_m2": 0.6,
+    "safe_capacity": 2,
+    "occupancy_percent": 150
+  },
+  {
+    "alert_id": "ALT20260303230855001",
+    "timestamp": "2026-03-03T23:08:55.466989",
+    "zone_id": 1,
+    "zone_name": "Zone 1",
+    "status": "WARNING",
+    "people_count": 3,
+    "density_per_m2": 0.6,
+    "safe_capacity": 2,
+    "occupancy_percent": 150
+  },
+  {
+    "alert_id": "ALT20260303230859003",
+    "timestamp": "2026-03-03T23:08:59.234694",
+    "zone_id": 3,
+    "zone_name": "Zone 3",
+    "status": "WARNING",
+    "people_count": 2,
+    "density_per_m2": 1.0,
+    "safe_capacity": 1,
+    "occupancy_percent": 200
+  },
+  {
+    "alert_id": "ALT20260303231506004",
+    "timestamp": "2026-03-03T23:15:06.365161",
+    "zone_id": 4,
+    "zone_name": "Zone 4",
+    "status": "WARNING",
+    "people_count": 8,
+    "density_per_m2": 0.8,
+    "safe_capacity": 5,
+    "occupancy_percent": 160
+  },
+  {
+    "alert_id": "ALT20260303231536002",
+    "timestamp": "2026-03-03T23:15:36.790270",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 2,
+    "density_per_m2": 0.6666666666666666,
+    "safe_capacity": 1,
+    "occupancy_percent": 200
+  },
+  {
+    "alert_id": "ALT20260303231559004",
+    "timestamp": "2026-03-03T23:15:59.232133",
+    "zone_id": 4,
+    "zone_name": "Zone 4",
+    "status": "WARNING",
+    "people_count": 6,
+    "density_per_m2": 0.6,
+    "safe_capacity": 5,
+    "occupancy_percent": 120
+  },
+  {
+    "alert_id": "ALT20260303231637004",
+    "timestamp": "2026-03-03T23:16:37.839544",
+    "zone_id": 4,
+    "zone_name": "Zone 4",
+    "status": "WARNING",
+    "people_count": 6,
+    "density_per_m2": 0.6,
+    "safe_capacity": 5,
+    "occupancy_percent": 120
+  },
+  {
+    "alert_id": "ALT20260303233424002",
+    "timestamp": "2026-03-03T23:34:24.349968",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 7,
+    "density_per_m2": 0.7,
+    "safe_capacity": 5,
+    "occupancy_percent": 140
+  },
+  {
+    "alert_id": "ALT20260303233456002",
+    "timestamp": "2026-03-03T23:34:56.007239",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 6,
+    "density_per_m2": 0.6,
+    "safe_capacity": 5,
+    "occupancy_percent": 120
+  },
+  {
+    "alert_id": "ALT20260303233529002",
+    "timestamp": "2026-03-03T23:35:29.084899",
+    "zone_id": 2,
+    "zone_name": "Zone 2",
+    "status": "WARNING",
+    "people_count": 6,
+    "density_per_m2": 0.6,
+    "safe_capacity": 5,
+    "occupancy_percent": 120
+  }
+]

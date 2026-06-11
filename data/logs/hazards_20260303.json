@@ -1,0 +1,66 @@
+[
+  {
+    "hazard_id": "EVACUATION_001",
+    "hazard_type": "MASS EVACUATION",
+    "severity": "HIGH",
+    "description": "Rapid crowd exodus across 2/3 zones \u2014 possible panic or unseen hazard",
+    "zone_name": "Multiple Zones",
+    "timestamp": "2026-03-03T23:08:57.233767",
+    "details": {
+      "zones_evacuating": 2,
+      "total_zones": 3
+    }
+  },
+  {
+    "hazard_id": "SURGE_1",
+    "hazard_type": "CROWD SURGE",
+    "severity": "CRITICAL",
+    "description": "Zone 1: Density surged +100% in 10 frames (0.40 \u2192 0.80 p/m\u00b2)",
+    "zone_name": "Zone 1",
+    "timestamp": "2026-03-03T23:08:58.079231",
+    "details": {
+      "pct_increase": 100.0,
+      "old_density": 0.4,
+      "new_density": 0.8
+    }
+  },
+  {
+    "hazard_id": "SURGE_3",
+    "hazard_type": "CROWD SURGE",
+    "severity": "CRITICAL",
+    "description": "Zone 3: Density surged +100% in 10 frames (0.50 \u2192 1.00 p/m\u00b2)",
+    "zone_name": "Zone 3",
+    "timestamp": "2026-03-03T23:08:59.504220",
+    "details": {
+      "pct_increase": 100.0,
+      "old_density": 0.5,
+      "new_density": 1.0
+    }
+  },
+  {
+    "hazard_id": "SURGE_4",
+    "hazard_type": "CROWD SURGE",
+    "severity": "HIGH",
+    "description": "Zone 4: Density surged +67% in 10 frames (0.30 \u2192 0.50 p/m\u00b2)",
+    "zone_name": "Zone 4",
+    "timestamp": "2026-03-03T23:16:07.870905",
+    "details": {
+      "pct_increase": 66.7,
+      "old_density": 0.3,
+      "new_density": 0.5
+    }
+  },
+  {
+    "hazard_id": "SURGE_2",
+    "hazard_type": "CROWD SURGE",
+    "severity": "CRITICAL",
+    "description": "Zone 2: Density surged +100% in 10 frames (0.13 \u2192 0.27 p/m\u00b2)",
+    "zone_name": "Zone 2",
+    "timestamp": "2026-03-03T23:25:53.453556",
+    "details": {
+      "pct_increase": 100.0,
+      "old_density": 0.13,
+      "new_density": 0.27
+    }
+  }
+]
